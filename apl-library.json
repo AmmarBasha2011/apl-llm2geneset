@@ -1,0 +1,20 @@
+{
+  "name": "llm2geneset",
+  "package": "llm2geneset",
+  "version": "1.0.0",
+  "title": "مكتبة llm2geneset للغة APL",
+  "description": "مكتبة llm2geneset للغة APL. كلمات عربية للغة APL تلف حزمة llm2geneset.",
+  "entry": "llm2geneset_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "llm2geneset"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "llm2geneset"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-llm2geneset"
+}
